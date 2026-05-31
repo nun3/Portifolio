@@ -1,246 +1,1003 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-    
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Portfólio</title>
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
-        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
-        integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous">
-        </script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
-        integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous">
-        </script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
-        integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous">
-        </script>
-
-    <script src="https://kit.fontawesome.com/f0e17cbf2f.js" crossorigin="anonymous"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Orivan Junior, QA Engineer com foco em Playwright, acelerador de qualidade com IA, migração de aplicações e automação de testes.">
+    <title>Orivan Junior | QA Engineer, Playwright e Qualidade com IA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        p {
-            font-family: Lato, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        :root {
+            --ink: #101820;
+            --muted: #61707f;
+            --paper: #f7f8f4;
+            --panel: #ffffff;
+            --line: #dfe5df;
+            --green: #2f6f5e;
+            --teal: #1f9d9a;
+            --amber: #d89235;
+            --night: #152433;
+            --shadow: 0 18px 50px rgba(16, 24, 32, 0.12);
         }
 
-        .foto-perfil {
-            height: 100%;
-            width: 10%;
-            max-width: auto;
-            border-radius: 50%;
-           
-        }
-
-        .icones {
-            padding-left: 5px;
-        }
-
-        .titulosBrancos {
-            text-decoration: underline;
-            text-underline-position: under;
-            padding-bottom: 20px;
-            text-transform: uppercase;
-            font-weight: 700;
-            color: white;
-        }
-
-        .titulosVerdes {
-            text-decoration: underline;
-            text-underline-position: under;
-            padding-bottom: 20px;
-            text-transform: uppercase;
-            font-weight: 700;
-            color:black;
-        }
-
-        .paragrafoBrancos {
-            color: white !important;
-        }
-
-
-        .jumbotron {
-            margin-bottom: 0px;
+        * {
+            box-sizing: border-box;
         }
 
         html {
             scroll-behavior: smooth;
         }
 
-        p {
-            color: black !important;
+        body {
+            margin: 0;
+            font-family: "Inter", Arial, sans-serif;
+            color: var(--ink);
+            background: var(--paper);
+            line-height: 1.6;
         }
 
-        .corPrimaria {
-            background-color: rgb(32, 31, 31);
+        a {
+            color: inherit;
         }
 
-        .itemMenu {
-            color: white;
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            border-bottom: 1px solid rgba(223, 229, 223, 0.78);
+            background: rgba(247, 248, 244, 0.86);
+            backdrop-filter: blur(18px);
+        }
+
+        .nav {
+            width: min(1160px, calc(100% - 40px));
+            height: 72px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            font-weight: 800;
+        }
+
+        .brand-mark {
+            width: 42px;
+            height: 42px;
+            display: grid;
+            place-items: center;
+            border-radius: 8px;
+            color: #fff;
+            background: linear-gradient(135deg, var(--green), var(--teal));
+            box-shadow: 0 10px 28px rgba(31, 157, 154, 0.25);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            padding: 10px 12px;
+            border-radius: 8px;
+            color: #42505c;
+            text-decoration: none;
+            font-size: 0.94rem;
+            font-weight: 700;
+        }
+
+        .nav-links a:hover {
+            background: #ebefe9;
+            color: var(--ink);
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 46px;
+            padding: 0 18px;
+            border: 1px solid transparent;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 800;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+        }
+
+        .button-primary {
+            color: #fff;
+            background: var(--green);
+            box-shadow: 0 14px 26px rgba(47, 111, 94, 0.24);
+        }
+
+        .button-primary:hover {
+            background: #255b4d;
+        }
+
+        .button-secondary {
+            color: var(--ink);
+            border-color: #cfd8d1;
+            background: rgba(255, 255, 255, 0.72);
+        }
+
+        .hero {
+            min-height: calc(100vh - 72px);
+            position: relative;
+            display: grid;
+            align-items: end;
+            overflow: hidden;
+            background: var(--night);
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(90deg, rgba(12, 20, 29, 0.96) 0%, rgba(12, 20, 29, 0.82) 42%, rgba(12, 20, 29, 0.24) 100%),
+                linear-gradient(180deg, rgba(12, 20, 29, 0.08) 0%, rgba(12, 20, 29, 0.86) 100%),
+                url("assets/qa-automation-hero.png") center right / cover no-repeat;
+        }
+
+        .hero-content {
+            position: relative;
+            width: min(1160px, calc(100% - 40px));
+            margin: 0 auto;
+            padding: 86px 0 64px;
+            color: #fff;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin: 0 0 20px;
+            color: #a5f3e7;
+            font-size: 0.84rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 34px;
+            height: 2px;
+            background: var(--amber);
+        }
+
+        h1 {
+            max-width: 780px;
+            margin: 0;
+            font-size: clamp(2.45rem, 6vw, 5.8rem);
+            line-height: 0.98;
+            letter-spacing: 0;
+        }
+
+        .hero-lead {
+            max-width: 700px;
+            margin: 26px 0 0;
+            color: #dbe8e5;
+            font-size: clamp(1.06rem, 2vw, 1.28rem);
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 34px;
+        }
+
+        .hero-metrics {
+            width: min(1160px, calc(100% - 40px));
+            position: relative;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            border-top: 1px solid rgba(255, 255, 255, 0.18);
+        }
+
+        .metric {
+            min-height: 118px;
+            padding: 26px 28px;
+            color: #fff;
+            border-right: 1px solid rgba(255, 255, 255, 0.14);
+            background: rgba(16, 24, 32, 0.42);
+        }
+
+        .metric:last-child {
+            border-right: 0;
+        }
+
+        .metric strong {
+            display: block;
+            font-size: 1.58rem;
+            line-height: 1.1;
+        }
+
+        .metric span {
+            display: block;
+            margin-top: 8px;
+            color: #c8d7d4;
+            font-size: 0.94rem;
+        }
+
+        main section {
+            padding: 86px 0;
+        }
+
+        .container {
+            width: min(1160px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+        .section-heading {
+            display: grid;
+            grid-template-columns: minmax(0, 0.8fr) minmax(280px, 1fr);
+            gap: 44px;
+            align-items: end;
+            margin-bottom: 34px;
+        }
+
+        .section-label {
+            margin: 0 0 10px;
+            color: var(--green);
+            font-size: 0.82rem;
+            font-weight: 800;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            margin: 0;
+            font-size: clamp(2rem, 4vw, 3.3rem);
+            line-height: 1.05;
+            letter-spacing: 0;
+        }
+
+        .section-copy {
+            margin: 0;
+            color: var(--muted);
+            font-size: 1.04rem;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 24px;
+        }
+
+        .panel {
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--panel);
+            box-shadow: var(--shadow);
+        }
+
+        .intro-panel {
+            padding: 34px;
+        }
+
+        .intro-panel p {
+            margin: 0 0 18px;
+            color: #35434e;
+            font-size: 1.04rem;
+        }
+
+        .intro-panel p:last-child {
+            margin-bottom: 0;
+        }
+
+        .focus-list {
+            display: grid;
+            gap: 1px;
+            overflow: hidden;
+            background: var(--line);
+        }
+
+        .focus-item {
+            display: grid;
+            grid-template-columns: 54px 1fr;
+            gap: 18px;
+            padding: 24px;
+            background: #fff;
+        }
+
+        .icon-box {
+            width: 54px;
+            height: 54px;
+            display: grid;
+            place-items: center;
+            border-radius: 8px;
+            color: var(--green);
+            background: #e7f2ee;
+            font-size: 1.34rem;
+            font-weight: 800;
+        }
+
+        .focus-item h3,
+        .experience-card h3 {
+            margin: 0 0 6px;
+            font-size: 1.08rem;
+        }
+
+        .focus-item p,
+        .experience-card p,
+        .timeline-list li {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .project-showcase {
+            background: #fff;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: 0.92fr 1.08fr;
+            gap: 24px;
+            align-items: stretch;
+        }
+
+        .project-summary {
+            padding: 34px;
+            color: #fff;
+            background:
+                linear-gradient(145deg, rgba(21, 36, 51, 0.96), rgba(47, 111, 94, 0.9)),
+                url("assets/qa-automation-hero.png") center / cover no-repeat;
+        }
+
+        .project-summary h3 {
+            margin: 0 0 16px;
+            font-size: clamp(1.6rem, 3vw, 2.3rem);
+            line-height: 1.05;
+        }
+
+        .project-summary p {
+            margin: 0 0 22px;
+            color: #dce9e6;
+        }
+
+        .project-link {
+            color: #fff;
+            font-weight: 800;
+            text-decoration: none;
+            border-bottom: 2px solid var(--amber);
+        }
+
+        .project-pill-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 24px;
+        }
+
+        .project-pill {
+            padding: 8px 10px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            border-radius: 8px;
+            color: #eaf5f2;
+            background: rgba(255, 255, 255, 0.09);
+            font-size: 0.88rem;
+            font-weight: 800;
+        }
+
+        .project-pillars {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .pillar-card {
+            padding: 24px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: #f9fbf8;
+        }
+
+        .pillar-card strong {
+            display: block;
+            margin-bottom: 10px;
+            color: var(--green);
+            font-size: 0.92rem;
+            text-transform: uppercase;
+        }
+
+        .pillar-card h3 {
+            margin: 0 0 8px;
+            font-size: 1.08rem;
+        }
+
+        .pillar-card p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .band {
+            color: #fff;
+            background: var(--night);
+        }
+
+        .band .section-label {
+            color: #a5f3e7;
+        }
+
+        .band .section-copy {
+            color: #c7d4d2;
+        }
+
+        .experience-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .experience-card {
+            padding: 26px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.07);
+        }
+
+        .role-meta {
+            margin-bottom: 18px;
+            color: #9fb0ad;
+            font-size: 0.93rem;
+            font-weight: 700;
+        }
+
+        .timeline-list {
+            display: grid;
+            gap: 10px;
+            margin: 18px 0 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .timeline-list li {
+            position: relative;
+            padding-left: 18px;
+            color: #d5dfdd;
+        }
+
+        .timeline-list li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0.68em;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--amber);
+        }
+
+        .skills-layout {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 24px;
+        }
+
+        .stack-panel {
+            padding: 30px;
+        }
+
+        .stack-panel h3 {
+            margin: 0 0 14px;
+            font-size: 1.24rem;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            padding: 9px 12px;
+            border: 1px solid #d9e2dc;
+            border-radius: 8px;
+            color: #31414b;
+            background: #fff;
+            font-size: 0.93rem;
+            font-weight: 700;
+        }
+
+        .principles {
+            display: grid;
+            gap: 14px;
+        }
+
+        .principle {
+            padding: 22px;
+            border-left: 4px solid var(--teal);
+            border-radius: 8px;
+            background: #fff;
+            box-shadow: 0 10px 34px rgba(16, 24, 32, 0.08);
+        }
+
+        .principle h3 {
+            margin: 0 0 6px;
+            font-size: 1.05rem;
+        }
+
+        .principle p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .education-strip {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .education-item {
+            padding: 24px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: #fff;
+        }
+
+        .education-item strong {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 1.04rem;
+        }
+
+        .education-item span {
+            color: var(--muted);
+        }
+
+        .contact {
+            padding: 78px 0;
+            color: #fff;
+            background:
+                linear-gradient(90deg, rgba(21, 36, 51, 0.96), rgba(21, 36, 51, 0.82)),
+                url("assets/qa-automation-hero.png") center / cover no-repeat;
+        }
+
+        .contact-inner {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 28px;
+            align-items: center;
+        }
+
+        .contact h2 {
+            max-width: 760px;
+        }
+
+        .contact p {
+            max-width: 680px;
+            margin: 18px 0 0;
+            color: #d3e0dd;
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            min-width: 230px;
+        }
+
+        .footer {
+            padding: 24px 0;
+            color: #6d7a84;
+            background: #fff;
+            border-top: 1px solid var(--line);
+        }
+
+        .footer .container {
+            display: flex;
+            justify-content: space-between;
+            gap: 18px;
+            flex-wrap: wrap;
+            font-size: 0.92rem;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            z-index: 30;
+            width: 58px;
+            height: 58px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            color: #fff;
+            background: #25d366;
+            box-shadow: 0 16px 32px rgba(37, 211, 102, 0.32);
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 900px) {
+            .nav {
+                height: auto;
+                padding: 16px 0;
+                align-items: flex-start;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .hero-content {
+                padding-top: 74px;
+            }
+
+            .hero-metrics,
+            .section-heading,
+            .about-grid,
+            .project-grid,
+            .project-pillars,
+            .experience-grid,
+            .skills-layout,
+            .education-strip,
+            .contact-inner {
+                grid-template-columns: 1fr;
+            }
+
+            .metric {
+                border-right: 0;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+            }
+
+            .metric:last-child {
+                border-bottom: 0;
+            }
+
+            main section {
+                padding: 68px 0;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .nav,
+            .container,
+            .hero-content,
+            .hero-metrics {
+                width: min(100% - 28px, 1160px);
+            }
+
+            .brand > span:not(.brand-mark) {
+                display: none;
+            }
+
+            .hero::before {
+                background:
+                    linear-gradient(90deg, rgba(12, 20, 29, 0.96) 0%, rgba(12, 20, 29, 0.88) 100%),
+                    url("assets/qa-automation-hero.png") center right / cover no-repeat;
+            }
+
+            .hero-actions,
+            .contact-actions {
+                width: 100%;
+            }
+
+            .button {
+                width: 100%;
+            }
+
+            .intro-panel,
+            .stack-panel {
+                padding: 24px;
+            }
+
+            .focus-item {
+                grid-template-columns: 1fr;
+            }
+
+            .whatsapp-float {
+                right: 16px;
+                bottom: 16px;
+            }
         }
     </style>
-   
 </head>
-
 <body>
-    
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
-    <a href="https://wa.me/5541991526177?text=Adorei%20seu%20Portfólio%20Orivan!%20" style="position:fixed;width:60px;height:60px;bottom:40px;right:40px;background-color:#25d366;color:#FFF;border-radius:50px;text-align:center;font-size:30px;box-shadow: 1px 1px 2px #888;
-      z-index:1000;" target="_blank">
-    <i style="margin-top:16px" class="fa fa-whatsapp"></i>
-    </a>
-    <nav class="navbar navbar-expand-md navbar-light" style="background-color:#2c3e50">
-        <a class="navbar-brand" href="#" style=color:white>Orivan Junior</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExample04"
-            aria-controls="navbarsExample04" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+    <header class="site-header">
+        <nav class="nav" aria-label="Navegação principal">
+            <a class="brand" href="#top" aria-label="Início">
+                <span class="brand-mark">OJ</span>
+                <span>Orivan Junior</span>
+            </a>
+            <div class="nav-links">
+                <a href="#sobre">Sobre</a>
+                <a href="#projeto">Projeto atual</a>
+                <a href="#experiencia">Experiência</a>
+                <a href="#competencias">Competências</a>
+                <a href="#contato">Contato</a>
+            </div>
+        </nav>
+    </header>
 
-        <div class="collapse navbar-collapse" id="navbarsExample04">
-            <ul class="navbar-nav mr-auto">
+    <a class="whatsapp-float" href="https://wa.me/5541991526177?text=Ol%C3%A1%20Orivan!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">W</a>
 
-            </ul>
-            <ul class="navbar-nav">
-                <li>
-                    <a href="#projetos" class="nav-link" style=color:white> Projetos</a>
-                </li>
-                <li>
-                    <a href="#sobre-mim" class="nav-link" style=color:white>Sobre mim</a>
-                </li>
-                <li>
-                    <a href="#experiencia-profissional" class="nav-link" style=color:white>Experiência Profissional</a>
-                </li>
-                <li>
-                    <a href="#contato" class="nav-link" style=color:white>Contato</a>
-                </li>
-            </ul>
-        </div>
-    </nav>
-
-    <section class="jumbotron text-center corPrimaria">
-        <div class="container">
-            <img class="foto-perfil"src="https://i.ibb.co/NpbSpcS/13346296-832127053584586-5445379123851506724-o.jpg" alt="Responsive image">
-            <h1 class="jumbotron-heading" style="color:white;text-transform: uppercase;">Orivan Junior</h1>
-            <p class="lead" style="color:white !important;">Análise e Desenvolvimentos de Sistemas-1ºSemestre
-            </p>
-            <p>
-                <a href="#contato" class="btn btn-dark my-2">Contato</a>
-            </p>
-            <a href="#"><i style="color:white" class="fab fa-github"></i></a>
-            <a href="#"><i style="color:white" class="fab fa-linkedin"></i></a>
-            <a href="#"><i style="color:white" class="fab fa-instagram"></i></a>
-        </div>
-    </section>
-    <!-- Projects -->
-    <div class="album py-5 bg-light " id="projetos">
-        <div class="container">
-            <h2 class="text-center jumbotron-heading titulosVerdes">Projetos</h2>
-            <div class="row">
-                <div class="col-md-6">
-                    <div class="card mb-4 box-shadow">
-                        <img class="card-img-top"
-                            data-src="holder.js/100px225?theme=thumb&amp;bg=55595c&amp;fg=eceeef&amp;text=Thumbnail"
-                            alt="Thumbnail [100%x225]" src="html>imagem do projeto"
-                            data-holder-rendered="true"
-                            style="height: 225px; width: 100%;max-width: 100%; display: block;">
-                        <div class="card-body">
-                            <p class="card-text">Esse é um projeto que eu desenvolvi usando as tecnologias A, B, C e D.
-                            </p>
-                            <ul>
-                                <li>C#</li>
-                                <li>Javascript</li>
-                                <li>Python</li>
-                            </ul>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <div class="btn-group">
-                                    <button type="button" class="btn btn-sm btn-outline-success">Ver Projeto</button>
-                                    <button type="button" class="btn btn-sm btn-outline-primary">Ver Código</button>
-                                </div>
-                                <small class="text-muted">9 mins</small>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="card mb-4 box-shadow">
-                        <img class="card-img-top"
-                            data-src="holder.js/100px225?theme=thumb&amp;bg=55595c&amp;fg=eceeef&amp;text=Thumbnail"
-                            alt="Thumbnail [100%x225]" src="html>imagem do projeto"
-                            data-holder-rendered="true" style="height: 225px; width: 100%; display: block;">
-                        <div class="card-body">
-                            <p class="card-text">Esse é um projeto que eu desenvolvi usando as tecnologias A, B, C e D.
-                            </p>
-                            <ul>
-                                <li>C#</li>
-                                <li>Javascript</li>
-                                <li>C#</li>
-                                <li>Python</li>
-                                <li>Javascript</li>
-                                <li>Python</li>
-                            </ul>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <div class="btn-group">
-                                    <button type="button" class="btn btn-sm btn-outline-success">Ver Projeto</button>
-                                    <button type="button" class="btn btn-sm btn-outline-primary">Ver Código</button>
-                                </div>
-                                <small class="text-muted">9 mins</small>
-                            </div>
-                        </div>
-                    </div>
+    <main id="top">
+        <section class="hero" aria-label="Apresentação">
+            <div class="hero-content">
+                <p class="eyebrow">QA Engineer | Playwright | Qualidade com IA</p>
+                <h1>Acelerador de qualidade com IA para migração de aplicações.</h1>
+                <p class="hero-lead">
+                    Sou Orivan Lemes dos Santos Junior, QA Engineer com foco atual em Playwright, automação de testes e iniciativas de IA que reduzem esforço manual em projetos de migração.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="mailto:thegoldengrace@gmail.com">Enviar e-mail</a>
+                    <a class="button button-secondary" href="./CV_Orivan_Junior%20(1).pdf" type="application/pdf" target="_blank" rel="noopener">Abrir CV em PDF</a>
+                    <a class="button button-secondary" href="https://www.linkedin.com/in/orivan-lemes-dos-santos-junior-26a912340/" target="_blank" rel="noopener">LinkedIn</a>
                 </div>
             </div>
-        </div>
-    </div>
+            <div class="hero-metrics" aria-label="Destaques profissionais">
+                <div class="metric">
+                    <strong>Playwright em foco</strong>
+                    <span>Automação moderna para testes funcionais, regressão e E2E.</span>
+                </div>
+                <div class="metric">
+                    <strong>Migração de aplicações</strong>
+                    <span>Qualidade para legado, novas versões e evolução de sistemas críticos.</span>
+                </div>
+                <div class="metric">
+                    <strong>Acelerador com IA</strong>
+                    <span>Geração e curadoria de testes, dados e documentação viva.</span>
+                </div>
+            </div>
+        </section>
 
-    <section class="jumbotron text-center corPrimaria" id="sobre-mim">
-        <div class="container">
-            <h2 class="jumbotron-heading titulosBrancos">Sobre mim</h2>
-            <p class="lead paragrafoBrancos">Olá! Meu nome é Orivan Junior. 
-                Cursando o primeiro ano de Análise e Desenvolvimentos de Sistemas. Cursos de aperfeiçoamento de programação em Java, 
-                JavaScript, Angular, React, Vue, Node, HTML, CSS, 
-                jQuery, Bootstrap Webpack Gulp MySQL. .</p>
-        </div>
-    </section>
-
-    <section Id="experiencia-profissional"> <!--LInk direto para experiencia profissional-->
-        <div class="album py-5 bg-light">
+        <section id="sobre">
             <div class="container">
-                <h2 class="text-center jumbotron-heading titulosVerdes">Experiência Profissional</h2>
-                <blockquote class="blockquote text-center">
-                    <p class="mb-0">De 2013 á 2015 atuei com projetos sociais na região metropolitana de Curitiba. Há 3 anos atuo
-                        como professor da rede pública de Pato Branco. Hoje busco me recolocar no mercado de
-                        trabalho para uma vaga a qual se enquadre melhor ao meu perfil analítico e atento às inovações
-                        tecnológicas.</p>
-                    <footer class="blockquote-footer">Prof.<cite title="Source Title"> Escola Mun.Udir Cantu- PR. </cite>
-                    </footer>
-                </blockquote>
-                
-            </div>
-        </div>
-    </section>
-
-    <section Id="contato" class="corPrimaria">
-        <div class="corPrimaria">
-            <div class="container-fluid">
-                <h3 style="padding-top:90px;" class="text-center titulosBrancos">Disponível para oportunidades</h3>
-                <h4 style="padding-bottom:90px;margin-bottom: 0px;color:white;" class="text-center">
-                    <svg class="bi bi-caret-down-fill" width="1em" height="1em" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M7.247 11.14L2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z"/>
-                      </svg>
-                      <p>
-                        <a href="mailto:thegoldengrace@gmail.com" class="btn btn-dark my-2">thegoldengrace@gmail.com</a>
+                <div class="section-heading">
+                    <div>
+                        <p class="section-label">Resumo</p>
+                        <h2>QA que conecta automação, legado e inovação aplicada.</h2>
+                    </div>
+                    <p class="section-copy">
+                        Experiência em testes manuais e automatizados, arquitetura de frameworks, pipelines de CI/CD e processos de migração de aplicações.
                     </p>
-                   
-                   
+                </div>
+                <div class="about-grid">
+                    <article class="panel intro-panel">
+                        <p>
+                            Atualmente, meu foco está em Playwright e no uso de IA como acelerador de qualidade em projetos de migração de aplicações, especialmente em contextos onde legado, documentação e segurança precisam caminhar juntos.
+                        </p>
+                        <p>
+                            Uno execução técnica com iniciativas de inovação, criando soluções práticas que elevam a qualidade dos produtos e apoiam o time de desenvolvimento. Minha atuação inclui automação, curadoria de testes gerados por IA, integração em CI/CD e validação de sistemas críticos.
+                        </p>
+                    </article>
+                    <div class="panel focus-list" aria-label="Frentes de atuação">
+                        <div class="focus-item">
+                            <div class="icon-box">01</div>
+                            <div>
+                                <h3>Qualidade em migração</h3>
+                                <p>Cobertura para legado, novas jornadas, critérios de aceite e riscos de negócio.</p>
+                            </div>
+                        </div>
+                        <div class="focus-item">
+                            <div class="icon-box">02</div>
+                            <div>
+                                <h3>Automação com Playwright</h3>
+                                <p>Suites funcionais, regressão e E2E com foco em estabilidade e manutenção.</p>
+                            </div>
+                        </div>
+                        <div class="focus-item">
+                            <div class="icon-box">03</div>
+                            <div>
+                                <h3>Acelerador com IA</h3>
+                                <p>Uso prático de IA para gerar testes, apoiar massa de dados e reduzir retrabalho.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
+        </section>
+
+        <section id="projeto" class="project-showcase">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-label">Projeto atual</p>
+                        <h2>Luminna AI como acelerador de qualidade.</h2>
+                    </div>
+                    <p class="section-copy">
+                        Atuação em iniciativa voltada a migração de aplicações, engenharia reversa do legado, automação de testes e segurança para ecossistemas digitais de seguradoras, corretoras e operadoras.
+                    </p>
+                </div>
+                <div class="project-grid">
+                    <article class="panel project-summary">
+                        <h3>Acelerando qualidade técnica com IA e Playwright.</h3>
+                        <p>
+                            Participo de um projeto em que a Luminna AI atua como ativo estratégico para reduzir dependência de conhecimento tácito, acelerar esteiras DevSecOps e apoiar evolução segura de sistemas críticos.
+                        </p>
+                        <p>
+                            Um dos principais contextos de atuação envolve o cliente BS, com foco em previsibilidade, consistência e escala durante iniciativas de migração.
+                        </p>
+                        <a class="project-link" href="https://www.linkedin.com/posts/luminna-ai-ugcPost-7434960441652604928-Jkd_/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFWQi_IBiTC62tBq4YZkeYLwOnlUPasS9Do" target="_blank" rel="noopener">Ver publicação da Luminna AI</a>
+                        <div class="project-pill-row" aria-label="Tecnologias e frentes do projeto">
+                            <span class="project-pill">Playwright</span>
+                            <span class="project-pill">IA aplicada a QA</span>
+                            <span class="project-pill">Migração de aplicações</span>
+                            <span class="project-pill">DevSecOps</span>
+                        </div>
+                    </article>
+                    <div class="project-pillars">
+                        <article class="pillar-card">
+                            <strong>01</strong>
+                            <h3>Inteligência sobre o legado</h3>
+                            <p>Engenharia reversa automatizada para identificar regras de negócio, aspectos técnicos e apoiar documentação viva.</p>
+                        </article>
+                        <article class="pillar-card">
+                            <strong>02</strong>
+                            <h3>Aceleração da esteira</h3>
+                            <p>Geração de testes automatizados e massa de dados a partir da análise do código, reduzindo esforço manual e retrabalho.</p>
+                        </article>
+                        <article class="pillar-card">
+                            <strong>03</strong>
+                            <h3>Segurança e compliance</h3>
+                            <p>Validações com atenção a governança, auditoria, bancos de dados e evolução segura de ambientes críticos.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experiencia" class="band">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-label">Experiência</p>
+                        <h2>Trajetória construída entre operação, automação e migração de sistemas.</h2>
+                    </div>
+                    <p class="section-copy">
+                        Da base técnica em suporte e redes até automação com IA em QA, minha experiência é orientada a resolver problemas reais de entrega.
+                    </p>
+                </div>
+                <div class="experience-grid">
+                    <article class="experience-card">
+                        <div class="role-meta">Sistran | Atual</div>
+                        <h3>Automatizador de Testes / QA</h3>
+                        <p>Playwright, acelerador de qualidade com IA e projetos de migração.</p>
+                        <ul class="timeline-list">
+                            <li>Automação com Playwright para apoiar qualidade em migração de aplicações.</li>
+                            <li>Atuação com Luminna AI em inteligência sobre legado, testes automatizados e massa de dados.</li>
+                            <li>Curadoria técnica de entregáveis gerados por IA, com atenção a segurança, compliance e CI/CD.</li>
+                        </ul>
+                    </article>
+                    <article class="experience-card">
+                        <div class="role-meta">Viasoft | 02/2022 a 03/2025</div>
+                        <h3>Automatizador de Testes</h3>
+                        <p>Automação Desktop, Web/API e validações integradas.</p>
+                        <ul class="timeline-list">
+                            <li>TestComplete com Gherkin, JavaScript, Delphi e banco de dados.</li>
+                            <li>Cypress com pré-condições por chamadas de serviço.</li>
+                            <li>POM, cenários híbridos Web + API e suporte a implantações.</li>
+                        </ul>
+                    </article>
+                    <article class="experience-card">
+                        <div class="role-meta">Ampernet Telecom | 01/2020 a 02/2022</div>
+                        <h3>Assistente de Relacionamento ao Cliente</h3>
+                        <p>Atendimento técnico e diagnóstico de conectividade.</p>
+                        <ul class="timeline-list">
+                            <li>Suporte técnico nível 1 e 2.</li>
+                            <li>Configuração de equipamentos Fiberhome, TP-Link e HG.</li>
+                            <li>Diagnóstico de rede com foco em estabilidade do serviço.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="competencias">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-label">Competências</p>
+                        <h2>Ferramentas e práticas para testar com contexto.</h2>
+                    </div>
+                    <p class="section-copy">
+                        Minha stack cobre automação moderna, metodologias ágeis, validações técnicas e uso de IA aplicada à qualidade em projetos reais.
+                    </p>
+                </div>
+                <div class="skills-layout">
+                    <article class="panel stack-panel">
+                        <h3>Stack principal</h3>
+                        <div class="tags">
+                            <span class="tag">Playwright</span>
+                            <span class="tag">Cypress</span>
+                            <span class="tag">TestComplete</span>
+                            <span class="tag">Selenium</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">POM</span>
+                            <span class="tag">Gherkin / BDD</span>
+                            <span class="tag">APIs</span>
+                            <span class="tag">CI/CD</span>
+                            <span class="tag">Scrum</span>
+                            <span class="tag">Kanban</span>
+                            <span class="tag">MCP</span>
+                            <span class="tag">Agentic Testing</span>
+                            <span class="tag">Migração de aplicações</span>
+                            <span class="tag">DevSecOps</span>
+                            <span class="tag">Massa de dados</span>
+                            <span class="tag">Validação de banco</span>
+                        </div>
+                    </article>
+                    <div class="principles">
+                        <article class="principle">
+                            <h3>Testes que protegem migrações</h3>
+                            <p>Cenários conectados ao legado, user stories, critérios de aceite e comportamento esperado pelo negócio.</p>
+                        </article>
+                        <article class="principle">
+                            <h3>Playwright como base de escala</h3>
+                            <p>Arquitetura, manutenção, padronização e leitura clara para que o time consiga evoluir suites de teste.</p>
+                        </article>
+                        <article class="principle">
+                            <h3>IA com revisão técnica</h3>
+                            <p>Uso de assistentes e aceleradores para criar testes, dados e documentação, mantendo curadoria e responsabilidade sobre o resultado.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section aria-label="Formação acadêmica">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-label">Formação</p>
+                        <h2>Base técnica e visão humana para qualidade.</h2>
+                    </div>
+                    <p class="section-copy">
+                        A combinação entre tecnologia e licenciatura ajuda na comunicação com times, documentação e leitura crítica dos processos.
+                    </p>
+                </div>
+                <div class="education-strip">
+                    <div class="education-item">
+                        <strong>Tecnólogo em Análise e Desenvolvimento de Sistemas</strong>
+                        <span>Estácio de Sá | 2022</span>
+                    </div>
+                    <div class="education-item">
+                        <strong>Licenciatura em História</strong>
+                        <span>UNINTER | 2019</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contact">
+            <div class="container contact-inner">
+                <div>
+                    <p class="section-label">Contato</p>
+                    <h2>Vamos conversar sobre qualidade, automação e migrações mais previsíveis?</h2>
+                    <p>Pato Branco, PR | Disponível para oportunidades e conversas técnicas sobre Playwright, QA, migração de aplicações e IA aplicada a testes.</p>
+                </div>
+                <div class="contact-actions">
+                    <a class="button button-primary" href="https://wa.me/5541991526177?text=Ol%C3%A1%20Orivan!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">WhatsApp</a>
+                    <a class="button button-secondary" href="mailto:thegoldengrace@gmail.com">thegoldengrace@gmail.com</a>
+                    <a class="button button-secondary" href="https://www.linkedin.com/in/orivan-lemes-dos-santos-junior-26a912340/" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <span>Orivan Lemes dos Santos Junior</span>
+            <span>QA Engineer | Playwright | Migração de aplicações | Qualidade com IA</span>
         </div>
-    </section>
-
-    <footer class="text-center" style="background-color:#2c3e50">
-        <p style="margin:0px;padding-top:15px;padding-bottom:15px;color:white !important">Copyright 2020 Nun3®
-        </p>
     </footer>
-
 </body>
-
 </html>
